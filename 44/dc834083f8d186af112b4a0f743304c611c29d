@@ -1,0 +1,12 @@
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "44dc834083f8d186af112b4a0f743304c611c29d",
+  "prompts": {},
+  "humans": {
+    "h_e2de7e7658121c": {
+      "author": "inzyster <inzyster@gmail.com>"
+    }
+  }
+}
